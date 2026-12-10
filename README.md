@@ -2,9 +2,9 @@
 
 **Full-Stack Developer · Software Engineer · AI Product Builder**
 
-I design and build web applications, business software, and practical digital products — from the first idea through development and deployment.
+I design and build web applications, business software, and practical digital products, from the first idea through development and deployment.
 
-Based in Kigali, Rwanda · Open to remote opportunities and technical collaborations.
+Based in Kigali, Rwanda · Building digital products and innovative technology.
 
 [Portfolio](https://gadishimwe.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gad-ishimwe/) · [Email](mailto:gadyishimwe1@gmail.com)
 
