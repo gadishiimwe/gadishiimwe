@@ -28,7 +28,7 @@ I value practical problem-solving, clear architecture, continuous learning, and 
 |---|---|
 | Frontend | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
 | Backend | Node.js, Express, PHP |
-| Databases | PostgreSQL, MySQL, MongoDB, Supabase |
+| Databases & query languages | SQL, PostgreSQL, MySQL, MongoDB, Supabase |
 | Tools & deployment | Git, GitHub, VS Code, Vercel |
 
 I’m continuing to deepen my knowledge of backend architecture, database design, and software engineering practices.
