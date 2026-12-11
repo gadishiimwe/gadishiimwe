@@ -33,6 +33,19 @@ I value practical problem-solving, clear architecture, continuous learning, and 
 
 I’m continuing to deepen my knowledge of backend architecture, database design, and software engineering practices.
 
+## AI Projects
+
+I also explore artificial intelligence through projects focused on assistants, voice interactions, and computer vision:
+
+| Project | Focus |
+|---|---|
+| **GadVision AI** | Exploring AI-powered computer vision and visual understanding. |
+| **GadVoice AI** | An AI voice project focused on natural voice-based interactions. |
+| **GadBot** | An AI assistant project exploring conversational experiences. |
+| **Keza AI** | A Kinyarwanda-focused AI assistant concept aimed at making AI more accessible through local language. |
+
+These projects reflect my interest in applying AI to practical problems and building useful experiences. More of my work is available on my [portfolio](https://gadishimwe.vercel.app).
+
 ## Selected Projects
 
 A selection of repositories and software projects I’ve worked on:
